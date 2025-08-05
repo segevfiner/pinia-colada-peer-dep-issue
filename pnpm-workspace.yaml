@@ -1,0 +1,6 @@
+packages:
+  - web-a
+  - web-b
+
+onlyBuiltDependencies:
+  - esbuild
